@@ -33,7 +33,7 @@
 
 /* other quarto variables */
 :root {
-  --quarto-font-monospace: Geist Mono;
+  --quarto-font-monospace: "Geist Mono";
 }
 
 /* syntax highlight based on Pandoc's rules */
@@ -233,4 +233,4 @@ code span.wa {
   content: "</";
 }
 
-/*# sourceMappingURL=271b78d0f8f614f1e66fe63748e7999e.css.map */
+/*# sourceMappingURL=f4ce1811f0df955c4e60b5c88c8eed2b.css.map */

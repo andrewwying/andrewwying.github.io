@@ -1,17 +1,17 @@
 [
   {
-    "objectID": "resume_cv.html#cv",
-    "href": "resume_cv.html#cv",
-    "title": "Andrew Ying",
-    "section": "CV",
-    "text": "CV"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Andrew Ying",
     "section": "",
     "text": "I am a first-year CS PhD student at Vanderbilt University in the Machine Automation, Perception, and Learning (MAPLE) Lab. I am advised by Dr. Jie Ying Wu.\nPreviously, I was a BS/MSE student at Johns Hopkins University, where I double majored in Biomedical Engineering and Computer Engineering. There, I researched surgical simulation in deformable and occluded environments under the mentorship of Dr. Adnan Munawar and Dr. Russell Taylor."
+  },
+  {
+    "objectID": "resume_cv.html#cv",
+    "href": "resume_cv.html#cv",
+    "title": "Andrew Ying",
+    "section": "CV",
+    "text": "CV"
   },
   {
     "objectID": "publications.html",
