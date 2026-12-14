@@ -4,7 +4,7 @@ subtitle: CS PhD @ Vanderbilt University
 about:
   id: hero-heading
   template: solana
-  image: https://media.licdn.com/dms/image/v2/D5603AQGp3DXS2qzkSw/profile-displayphoto-scale_200_200/B56aEJNOAvLEAc-/0/1791155825550?e=1792627200&v=beta&t=y30CtB4NQ7vdqUNmuKdfvcp3Ud7Elp85WNAUNz73q3E
+  image: files/3P5A7572.JPG
   image-shape: rectangle
   links:
     - icon: linkedin
